@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 425 | 30 |
+| 426 | 30 |
 
 ---
 
@@ -30,7 +30,7 @@
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (194)
+- [greedy](#greedy) (195)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (89)
 - [interactive](#interactive) (1)
@@ -663,6 +663,7 @@
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.java) |
 | 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.java) |
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.java) |
+| 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/A%20-%20Domino%20String/solution.java) |
 
 ### hashing
 
