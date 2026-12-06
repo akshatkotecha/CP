@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 426 | 30 |
+| 427 | 30 |
 
 ---
 
@@ -19,7 +19,7 @@
 - [bitmasks](#bitmasks) (23)
 - [brute force](#brute-force) (79)
 - [combinatorics](#combinatorics) (10)
-- [constructive algorithms](#constructive-algorithms) (76)
+- [constructive algorithms](#constructive-algorithms) (77)
 - [data structures](#data-structures) (20)
 - [dfs and similar](#dfs-and-similar) (6)
 - [dp](#dp) (31)
@@ -34,7 +34,7 @@
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (89)
 - [interactive](#interactive) (1)
-- [math](#math) (182)
+- [math](#math) (183)
 - [number theory](#number-theory) (42)
 - [schedules](#schedules) (3)
 - [shortest paths](#shortest-paths) (2)
@@ -328,6 +328,7 @@
 | 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.java) |
 | 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.java) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.java) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
 
 ### data structures
 
@@ -957,6 +958,7 @@
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.java) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/E%20-%20Avalanche/solution.java) |
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.java) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
 
 ### number theory
 
