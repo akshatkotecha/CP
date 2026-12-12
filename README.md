@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 427 | 30 |
+| 429 | 30 |
 
 ---
 
@@ -32,13 +32,13 @@
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (195)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (89)
+- [implementation](#implementation) (91)
 - [interactive](#interactive) (1)
-- [math](#math) (183)
+- [math](#math) (185)
 - [number theory](#number-theory) (42)
 - [schedules](#schedules) (3)
 - [shortest paths](#shortest-paths) (2)
-- [sortings](#sortings) (68)
+- [sortings](#sortings) (69)
 - [strings](#strings) (42)
 - [trees](#trees) (3)
 - [two pointers](#two-pointers) (23)
@@ -765,6 +765,8 @@
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.java) |
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.java) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 
 ### interactive
 
@@ -959,6 +961,8 @@
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/E%20-%20Avalanche/solution.java) |
 | 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.java) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 
 ### number theory
 
@@ -1094,6 +1098,7 @@
 | 2264C | [Madamant's Skating Dynasty](https://codeforces.com/contest/2264/problem/C) | 1400 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2264/C%20-%20Madamant's%20Skating%20Dynasty/solution.java) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.java) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 
 ### strings
 
