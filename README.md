@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 429 | 30 |
+| 431 | 30 |
 
 ---
 
@@ -16,13 +16,13 @@
 - [2-sat](#2-sat) (1)
 - [Uncategorized](#uncategorized) (33)
 - [binary search](#binary-search) (18)
-- [bitmasks](#bitmasks) (23)
+- [bitmasks](#bitmasks) (24)
 - [brute force](#brute-force) (79)
 - [combinatorics](#combinatorics) (10)
-- [constructive algorithms](#constructive-algorithms) (77)
+- [constructive algorithms](#constructive-algorithms) (78)
 - [data structures](#data-structures) (20)
 - [dfs and similar](#dfs-and-similar) (6)
-- [dp](#dp) (31)
+- [dp](#dp) (32)
 - [dsu](#dsu) (2)
 - [expression parsing](#expression-parsing) (1)
 - [fft](#fft) (1)
@@ -30,7 +30,7 @@
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (195)
+- [greedy](#greedy) (196)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (91)
 - [interactive](#interactive) (1)
@@ -148,6 +148,7 @@
 | 2218E | [The 67th XOR Problem](https://codeforces.com/contest/2218/problem/E) | 1200 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2218/E%20-%20The%2067th%20XOR%20Problem/solution.java) |
 | 2225D | [Exceptional Segments](https://codeforces.com/contest/2225/problem/D) | 1500 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2225/D%20-%20Exceptional%20Segments/solution.java) |
 | 2261B | [What's the Capital of France?](https://codeforces.com/contest/2261/problem/B) | 1100 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2261/B%20-%20What's%20the%20Capital%20of%20France%3F/solution.java) |
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
 
 ### brute force
 
@@ -329,6 +330,7 @@
 | 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.java) |
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.java) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
 
 ### data structures
 
@@ -401,6 +403,7 @@
 | 2247A | [Zero Sum](https://codeforces.com/contest/2247/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2247/A%20-%20Zero%20Sum/solution.java) |
 | 2274A | [The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2274/A%20-%20The%20Projections%20of%20Paco/solution.java) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/E%20-%20Avalanche/solution.java) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 
 ### dsu
 
@@ -665,6 +668,7 @@
 | 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.java) |
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.java) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/A%20-%20Domino%20String/solution.java) |
+| 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 
 ### hashing
 
