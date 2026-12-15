@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 432 | 30 |
+| 433 | 30 |
 
 ---
 
@@ -30,7 +30,7 @@
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (196)
+- [greedy](#greedy) (197)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (92)
 - [interactive](#interactive) (1)
@@ -669,6 +669,7 @@
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.java) |
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/A%20-%20Domino%20String/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.java) |
 
 ### hashing
 
