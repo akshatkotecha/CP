@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 436 | 30 |
+| 437 | 30 |
 
 ---
 
@@ -17,7 +17,7 @@
 - [Uncategorized](#uncategorized) (34)
 - [binary search](#binary-search) (18)
 - [bitmasks](#bitmasks) (24)
-- [brute force](#brute-force) (79)
+- [brute force](#brute-force) (80)
 - [combinatorics](#combinatorics) (10)
 - [constructive algorithms](#constructive-algorithms) (79)
 - [data structures](#data-structures) (20)
@@ -30,9 +30,9 @@
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (198)
+- [greedy](#greedy) (199)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (93)
+- [implementation](#implementation) (94)
 - [interactive](#interactive) (1)
 - [math](#math) (186)
 - [number theory](#number-theory) (42)
@@ -234,6 +234,7 @@
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.java) |
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.java) |
 | 2288A | [Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2288/A%20-%20Youmu%20Konpaku%20and%20the%20Duel/solution.java) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
 
 ### combinatorics
 
@@ -672,6 +673,7 @@
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/A%20-%20Domino%20String/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.java) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### hashing
@@ -776,6 +778,7 @@
 | 2293A | [Sticky Key](https://codeforces.com/contest/2293/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2293/A%20-%20Sticky%20Key/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### interactive
