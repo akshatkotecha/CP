@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 433 | 30 |
+| 434 | 30 |
 
 ---
 
@@ -30,9 +30,9 @@
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (197)
+- [greedy](#greedy) (198)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (92)
+- [implementation](#implementation) (93)
 - [interactive](#interactive) (1)
 - [math](#math) (185)
 - [number theory](#number-theory) (42)
@@ -670,6 +670,7 @@
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/A%20-%20Domino%20String/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.java) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### hashing
 
@@ -773,6 +774,7 @@
 | 2293A | [Sticky Key](https://codeforces.com/contest/2293/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2293/A%20-%20Sticky%20Key/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### interactive
 
