@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 434 | 30 |
+| 435 | 30 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [*special](#special) (4)
 - [2-sat](#2-sat) (1)
-- [Uncategorized](#uncategorized) (33)
+- [Uncategorized](#uncategorized) (34)
 - [binary search](#binary-search) (18)
 - [bitmasks](#bitmasks) (24)
 - [brute force](#brute-force) (79)
@@ -97,6 +97,7 @@
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.java) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.java) |
 | 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/D%20-%20Letters%20Down/solution.java) |
+| 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.java) |
 
 ### binary search
 
