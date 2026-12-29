@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 435 | 30 |
+| 436 | 30 |
 
 ---
 
@@ -19,7 +19,7 @@
 - [bitmasks](#bitmasks) (24)
 - [brute force](#brute-force) (79)
 - [combinatorics](#combinatorics) (10)
-- [constructive algorithms](#constructive-algorithms) (78)
+- [constructive algorithms](#constructive-algorithms) (79)
 - [data structures](#data-structures) (20)
 - [dfs and similar](#dfs-and-similar) (6)
 - [dp](#dp) (32)
@@ -34,7 +34,7 @@
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (93)
 - [interactive](#interactive) (1)
-- [math](#math) (185)
+- [math](#math) (186)
 - [number theory](#number-theory) (42)
 - [schedules](#schedules) (3)
 - [shortest paths](#shortest-paths) (2)
@@ -332,6 +332,7 @@
 | 2292C | [Finding Shapes in the Clouds](https://codeforces.com/contest/2292/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/C%20-%20Finding%20Shapes%20in%20the%20Clouds/solution.java) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |
 
 ### data structures
 
@@ -972,6 +973,7 @@
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2294/B%20-%20Koshary%20II/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |
 
 ### number theory
 
