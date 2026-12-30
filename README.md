@@ -6,18 +6,18 @@
 
 | Total Problems | Topics |
 |---|---|
-| 437 | 30 |
+| 439 | 30 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (4)
-- [2-sat](#2-sat) (1)
+- [2-sat](#2-sat) (2)
 - [Uncategorized](#uncategorized) (34)
 - [binary search](#binary-search) (18)
 - [bitmasks](#bitmasks) (24)
-- [brute force](#brute-force) (80)
+- [brute force](#brute-force) (81)
 - [combinatorics](#combinatorics) (10)
 - [constructive algorithms](#constructive-algorithms) (79)
 - [data structures](#data-structures) (20)
@@ -26,11 +26,11 @@
 - [dsu](#dsu) (2)
 - [expression parsing](#expression-parsing) (1)
 - [fft](#fft) (1)
-- [games](#games) (14)
+- [games](#games) (15)
 - [geometry](#geometry) (6)
 - [graph matchings](#graph-matchings) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (199)
+- [greedy](#greedy) (200)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (94)
 - [interactive](#interactive) (1)
@@ -38,7 +38,7 @@
 - [number theory](#number-theory) (42)
 - [schedules](#schedules) (3)
 - [shortest paths](#shortest-paths) (2)
-- [sortings](#sortings) (69)
+- [sortings](#sortings) (70)
 - [strings](#strings) (43)
 - [trees](#trees) (3)
 - [two pointers](#two-pointers) (23)
@@ -59,6 +59,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2259E | [Treasure Map Destruction (Constructive Version)](https://codeforces.com/contest/2259/problem/E) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2259/E%20-%20Treasure%20Map%20Destruction%20(Constructive%20Version)/solution.java) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
 
 ### Uncategorized
 
@@ -235,6 +236,7 @@
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.java) |
 | 2288A | [Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2288/A%20-%20Youmu%20Konpaku%20and%20the%20Duel/solution.java) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
 
 ### combinatorics
 
@@ -445,6 +447,7 @@
 | 2244A | [Iskander and Drawings](https://codeforces.com/contest/2244/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2244/A%20-%20Iskander%20and%20Drawings/solution.java) |
 | 2271B | [MEX Game](https://codeforces.com/contest/2271/problem/B) | 1000 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2271/B%20-%20MEX%20Game/solution.java) |
 | 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2290/E%20-%20Avalanche/solution.java) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.java) |
 
 ### geometry
 
@@ -674,6 +677,7 @@
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.java) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### hashing
@@ -1113,6 +1117,7 @@
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
 | 2292B | [Grapefruit Juice](https://codeforces.com/contest/2292/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2292/B%20-%20Grapefruit%20Juice/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | 800 | [Java 21](https://github.com/akshatkotecha/CP/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
 
 ### strings
 
